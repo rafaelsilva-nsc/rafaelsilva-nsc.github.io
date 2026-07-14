@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael da Silva Nascimento | Links Profissionais</title>
+    
+    <!-- Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração de tema personalizado no Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ifpb: {
+                            green: '#32A041',
+                            dark: '#1E293B',
+                            light: '#F8FAFC'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para os ícones das redes sociais e contatos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Fundo com gradiente escuro sofisticado */
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        /* Animação suave para a entrada dos elementos */
+        .fade-in-up {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Delays em cascata para os links */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+        .delay-500 { animation-delay: 500ms; }
+    </style>
+</head>
+<body class="min-h-screen text-slate-200 flex flex-col items-center py-12 px-4 sm:px-6 relative overflow-x-hidden">
+
+    <!-- Efeito de brilho de fundo -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-ifpb-green opacity-5 rounded-full blur-[100px] pointer-events-none"></div>
+
+    <main class="w-full max-w-md z-10">
+        
+        <!-- Cabeçalho / Perfil -->
+        <header class="flex flex-col items-center text-center fade-in-up">
+            <!-- Imagem de Perfil gerada dinamicamente com as iniciais -->
+            <div class="relative">
+                <img src="https://ui-avatars.com/api/?name=Rafael+da+Silva+Nascimento&background=32A041&color=fff&size=256&font-size=0.33" 
+                     alt="Foto de Perfil de Rafael" 
+                     class="w-32 h-32 rounded-full object-cover border-4 border-slate-800 shadow-xl shadow-black/30 mb-4 transition-transform hover:scale-105 duration-300">
+                <!-- Ícone de selo de verificação -->
+                <div class="absolute bottom-4 right-0 bg-blue-500 rounded-full w-8 h-8 flex items-center justify-center border-4 border-slate-900 text-white text-xs">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+            </div>
+
+            <!-- Nome e Cargo -->
+            <h1 class="text-2xl font-bold text-white tracking-tight mb-1">Rafael da Silva Nascimento</h1>
+            <p class="text-ifpb-green font-medium text-sm tracking-wide uppercase mb-3">Servidor Público Federal</p>
+
+            <!-- Tags de Informação -->
+            <div class="flex flex-wrap justify-center gap-2 mb-4">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">
+                    <i class="fa-solid fa-cake-candles mr-2 text-slate-400"></i> 29 anos
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">
+                    <i class="fa-solid fa-location-dot mr-2 text-slate-400"></i> Monteiro, PB
+                </span>
+            </div>
+
+            <!-- Bio resumida -->
+            <p class="text-slate-400 text-sm leading-relaxed max-w-[90%] mb-8">
+                Técnico de Laboratório na área de <strong>Informática</strong> no Instituto Federal da Paraíba (IFPB) - <strong>Campus Monteiro</strong>. Especialista em infraestrutura, redes e suporte acadêmico e tecnológico.
+            </p>
+        </header>
+
+        <!-- Seção de Links -->
+        <section class="flex flex-col gap-4 w-full">
+            
+            <!-- Link: LinkedIn -->
+            <a href="https://www.linkedin.com/in/rafaelsilvansc/" target="_blank" rel="noopener noreferrer" 
+               class="fade-in-up delay-100 group flex items-center p-4 bg-slate-800/50 hover:bg-slate-700 border border-slate-700 hover:border-blue-500 rounded-xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-black/10">
+                <div class="w-12 h-12 flex items-center justify-center bg-blue-600/10 text-blue-500 rounded-lg group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                    <i class="fa-brands fa-linkedin-in text-xl"></i>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h2 class="text-slate-200 font-semibold group-hover:text-white transition-colors">LinkedIn</h2>
+                    <p class="text-xs text-slate-400">Conecte-se comigo profissionalmente</p>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-white transition-colors text-sm"></i>
+            </a>
+
+            <!-- Link: Currículo Lattes -->
+            <a href="http://lattes.cnpq.br/5012222296146297" target="_blank" rel="noopener noreferrer" 
+               class="fade-in-up delay-200 group flex items-center p-4 bg-slate-800/50 hover:bg-slate-700 border border-slate-700 hover:border-sky-400 rounded-xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-black/10">
+                <div class="w-12 h-12 flex items-center justify-center bg-sky-500/10 text-sky-400 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-graduation-cap text-xl"></i>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h2 class="text-slate-200 font-semibold group-hover:text-white transition-colors">Currículo Lattes</h2>
+                    <p class="text-xs text-slate-400">Minha trajetória acadêmica e profissional</p>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-white transition-colors text-sm"></i>
+            </a>
+
+            <!-- Link: GitHub -->
+            <a href="https://github.com/rafaelsilva-nsc" target="_blank" rel="noopener noreferrer" 
+               class="fade-in-up delay-300 group flex items-center p-4 bg-slate-800/50 hover:bg-slate-700 border border-slate-700 hover:border-slate-300 rounded-xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-black/10">
+                <div class="w-12 h-12 flex items-center justify-center bg-slate-600/30 text-slate-300 rounded-lg group-hover:bg-slate-300 group-hover:text-slate-900 transition-colors">
+                    <i class="fa-brands fa-github text-xl"></i>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h2 class="text-slate-200 font-semibold group-hover:text-white transition-colors">GitHub</h2>
+                    <p class="text-xs text-slate-400">Projetos, scripts e contribuições</p>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-white transition-colors text-sm"></i>
+            </a>
+
+            <!-- Link: Portal IFPB Monteiro -->
+            <a href="https://www.ifpb.edu.br/campus/monteiro" target="_blank" rel="noopener noreferrer" 
+               class="fade-in-up delay-400 group flex items-center p-4 bg-slate-800/50 hover:bg-slate-700 border border-slate-700 hover:border-ifpb-green rounded-xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-black/10">
+                <div class="w-12 h-12 flex items-center justify-center bg-ifpb-green/10 text-ifpb-green rounded-lg group-hover:bg-ifpb-green group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-building-columns text-xl"></i>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h2 class="text-slate-200 font-semibold group-hover:text-white transition-colors">IFPB Campus Monteiro</h2>
+                    <p class="text-xs text-slate-400">Portal da instituição onde atuo</p>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-white transition-colors text-sm"></i>
+            </a>
+
+            <!-- Link: WhatsApp / Contato -->
+            <a href="https://wa.me/5583991984210" target="_blank" rel="noopener noreferrer" 
+               class="fade-in-up delay-500 group flex items-center p-4 bg-slate-800/50 hover:bg-slate-700 border border-slate-700 hover:border-emerald-500 rounded-xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-black/10">
+                <div class="w-12 h-12 flex items-center justify-center bg-emerald-500/10 text-emerald-500 rounded-lg group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h2 class="text-slate-200 font-semibold group-hover:text-white transition-colors">Contato Profissional</h2>
+                    <p class="text-xs text-slate-400">Envie uma mensagem via WhatsApp</p>
+                </div>
+                <i class="fa-solid fa-chevron-right text-slate-500 group-hover:text-white transition-colors text-sm"></i>
+            </a>
+
+        </section>
+
+        <!-- Seção de Áreas de Atuação / Skills -->
+        <section class="mt-10 fade-in-up" style="animation-delay: 600ms;">
+            <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-4 text-center">Áreas de Atuação</h3>
+            <div class="flex flex-wrap justify-center gap-2">
+                <span class="px-3 py-1.5 bg-slate-800/80 border border-slate-700 rounded-lg text-xs font-medium text-slate-300 hover:border-ifpb-green hover:text-white cursor-default transition-colors">Hardware & Manutenção</span>
+                <span class="px-3 py-1.5 bg-slate-800/80 border border-slate-700 rounded-lg text-xs font-medium text-slate-300 hover:border-ifpb-green hover:text-white cursor-default transition-colors">Redes de Computadores</span>
+                <span class="px-3 py-1.5 bg-slate-800/80 border border-slate-700 rounded-lg text-xs font-medium text-slate-300 hover:border-ifpb-green hover:text-white cursor-default transition-colors">Sistemas Operacionais (Linux/Win)</span>
+                <span class="px-3 py-1.5 bg-slate-800/80 border border-slate-700 rounded-lg text-xs font-medium text-slate-300 hover:border-ifpb-green hover:text-white cursor-default transition-colors">Suporte Acadêmico</span>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="mt-12 text-center fade-in-up" style="animation-delay: 700ms;">
+            <p class="text-slate-500 text-xs">
+                &copy; <span id="year"></span> | Rafael da Silva Nascimento
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- Script simples para atualizar o ano do rodapé automaticamente -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
